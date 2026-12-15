@@ -2,6 +2,7 @@
   "name": "twistyy-website",
   "private": true,
   "scripts": {
+    "test": "node --experimental-strip-types --test tests/*.test.mjs",
     "dev": "next dev",
     "build": "next build",
     "start": "next start",
