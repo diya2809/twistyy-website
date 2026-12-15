@@ -3,9 +3,10 @@ export const instagram = "https://www.instagram.com/twistyy.craft/";
 export function whatsapp(
   message = "Hi Twistyy.craft! I'd love to know more about your handmade flowers.",
 ) {
-  return (
-    "https://wa.me/" + businessNumber + "?text=" + encodeURIComponent(message)
-  );
+  // A field length limit can cut an emoji in half. URLSearchParams safely
+  // replaces isolated surrogates instead of throwing during checkout.
+  const query = new URLSearchParams({ text: message });
+  return "https://wa.me/" + businessNumber + "?" + query.toString();
 }
 export const products = [
   { slug: "blush-tulip", name: "Blush Tulip", kind: 2, cat: 2, price: 50 },

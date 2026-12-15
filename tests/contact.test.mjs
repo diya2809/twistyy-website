@@ -15,3 +15,8 @@ test("WhatsApp preserves a single message including URL delimiters", () => {
   assert.deepEqual([...url.searchParams], [["text", note]]);
   assert.equal(url.hash, "");
 });
+
+test("an incomplete emoji cannot break an order link", () => {
+  const url = new URL(whatsapp("🌷 wrap \uD83C"));
+  assert.equal(url.searchParams.get("text"), "🌷 wrap \uFFFD");
+});

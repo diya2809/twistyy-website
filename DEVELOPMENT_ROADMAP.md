@@ -13,7 +13,7 @@ For each phase, run the relevant tests, lint and production build, inspect chang
 ## Phase 2 · Catalogue and contact reliability
 
 - [x] T002 `test` Add a Node test command and WhatsApp link coverage. **Check** — Round-trip punctuation, multilingual text and line breaks against the business number.
-- [ ] T003 `fix` Handle broken UTF-16 in customer notes. **Check** — Test a split emoji and verify valid emoji remain intact.
+- [x] T003 `fix` Handle broken UTF-16 in customer notes. **Check** — Test a split emoji and verify valid emoji remain intact.
 - [ ] T004 `test` Guard catalogue identity and pricing rules. **Check** — Check unique paths, category membership, starting prices and quote labels.
 
 ## Phase 3 · Accessible shopping controls
