@@ -32,3 +32,18 @@ Optional settings in an untracked `.env.local` file enable the contact links.
 Restart the development server after changes. Without these values, Instagram
 shows a placeholder and visitors can copy enquiry drafts. Both settings are
 visible in the browser. Never put secrets in public variables or commit credentials.
+
+## Production deployment on Vercel
+
+Import `diya2809/twistyy-website` into Vercel and use `main` as the production
+branch. Select the Next.js preset with the repository root as the project
+directory. Keep the default output directory and use Node.js 22 to match
+the verified local build. The storefront builds without contact settings.
+
+Before a release, run `npm ci`, `npm run build` and `npm start`. Check the
+production page at 320, 390, 768, 1024 and 1440 CSS pixels. Confirm that
+the page fits the viewport, open Shop, filter by Keychains, then open and
+close the Daisy Charm enquiry. Repeat on the Vercel preview before launch.
+
+The catalogue still uses placeholder illustrations. Confirm product details
+and test the public contact links before announcing the store.
