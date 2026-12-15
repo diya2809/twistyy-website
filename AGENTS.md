@@ -1,10 +1,12 @@
 # Project workflow
 
-Verify each completed development phase, review the staged changes for secrets and
-commit the phase with a descriptive message. Keep dependencies, generated output,
-environment files and credentials out of Git. Work only in the twistyy-website
-repository. Leave the parent repository untouched. Wait for the user to supply
-the GitHub repository URL before pushing.
+Follow DEVELOPMENT_ROADMAP.md. Verify each independent task before committing
+it with its checkbox update. Use feat, fix, style, refactor, test, docs, perf or
+chore. Never pad the count, backdate commits or rewrite history. Preserve the
+existing design and behaviour. Review staged changes for secrets and exclude
+dependencies, build output, environment files and credentials. Leave the parent
+repository untouched. Push verified phases in batches to the connected GitHub
+main branch and report the cumulative commit count after each phase.
 
 <!-- BEGIN:nextjs-agent-rules -->
 
