@@ -16,7 +16,7 @@ import Art from "./Art";
 
 import Link from "next/link";
 import Enquiry from "./Enquiry";
-import { products, priceLabel, whatsapp } from "./shop";
+import { instagram, products, priceLabel, whatsapp } from "./shop";
 const categories = ["All", "Keychains", "Flowers", "Bouquets"];
 function subscribe(listener: () => void) {
   window.addEventListener("storage", listener);
@@ -45,7 +45,6 @@ const links = [
   ["Wholesale", "wholesale"],
   ["Weddings & events", "events"],
 ];
-const instagram = process.env.NEXT_PUBLIC_INSTAGRAM_URL;
 
 export default function Home() {
   const [menu, setMenu] = useState(false),
@@ -301,11 +300,9 @@ export default function Home() {
       </main>
       <footer>
         © Twistyy.craft{" "}
-        {instagram ? (
-          <a href={instagram}>Instagram ↗</a>
-        ) : (
-          <span>Instagram · coming soon</span>
-        )}
+        <a href={instagram} target="_blank" rel="noopener noreferrer">
+          Instagram ↗
+        </a>
         <a href={whatsapp()} target="_blank" rel="noopener noreferrer">
           WhatsApp ↗
         </a>

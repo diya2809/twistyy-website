@@ -22,7 +22,7 @@ Edit products and enquiry options in `app/page.tsx`. The labelled canvas
 illustrations in `app/Art.tsx` stand in for product photography. Favourites
 are stored in the visitor's browser. Payments and a database are outside the current scope.
 
-The public WhatsApp Business destination and link builder live in `app/shop.ts`. Review the prefilled chat before sending. Prices are estimates and bouquets require a quote. Set `NEXT_PUBLIC_INSTAGRAM_URL` in an untracked `.env.local` for Instagram. Never put secrets in public settings.
+The public WhatsApp Business number, message link builder and Instagram URL live in `app/shop.ts`. Neither contact link requires environment variables on Vercel. Customers review and send the prefilled message in WhatsApp. Prices are estimates and bouquets require a quote.
 
 ## Production deployment on Vercel
 

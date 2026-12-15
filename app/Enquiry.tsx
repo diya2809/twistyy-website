@@ -51,7 +51,7 @@ export default function Enquiry({ topic }: { topic: string }) {
           onChange={(e) => setValues({ ...values, Details: e.target.value })}
         />
       </label>
-      <button className="pill">Continue on WhatsApp ↗</button>
+      <button type="submit" className="pill">Send via WhatsApp</button>
     </form>
   );
 }

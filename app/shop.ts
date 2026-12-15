@@ -1,4 +1,5 @@
 const businessNumber = "919016815103";
+export const instagram = "https://www.instagram.com/twistyy.craft/";
 export function whatsapp(
   message = "Hi Twistyy.craft! I'd love to know more about your handmade flowers.",
 ) {
