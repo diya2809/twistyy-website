@@ -1,4 +1,33 @@
 @import "tailwindcss";
+.bag{position:fixed;bottom:calc(86px + env(safe-area-inset-bottom));right:21px;display:flex;gap:3px;align-items:center;justify-content:center;padding:12px;border-radius:32px;background:#fffaf4;box-shadow:0 3px 18px #233a2933;z-index:5;color:#435c47}
+.quick{display:block;margin-top:12px;border-radius:22px;padding:10px 4px;background:#435c47;color:white;font-size:clamp(11px,1vw,14px)}
+.quick:hover{background:#314633;color:white}
+.basket .order{clear:both}
+.basket .order fieldset{margin-top:16px}
+@media(max-width:800px){.bag{right:15px;bottom:calc(80px + env(safe-area-inset-bottom))}}
+.chat{position:fixed;right:20px;bottom:calc(18px + env(safe-area-inset-bottom));display:flex;gap:9px;align-items:center;background:#276343;color:white;padding:15px 20px;border-radius:40px;box-shadow:0 6px 24px #253f3338;z-index:5;font-weight:600;border:2px solid ivory}
+a.chat:hover{background:#184d32;color:white;transform:translateY(-3px)}
+.product{display:grid;grid-template-columns:1fr 1fr;gap:6%;padding:5% 8% 120px;background:linear-gradient(135deg,#fff1ed,#fffdf7)}
+.product figure{align-self:start;background:#fae6e4;border-radius:24px;padding:6%}
+.product h1{font-size:clamp(46px,5vw,82px)}
+.product section,.order fieldset,.order label{min-width:0}
+.order label{display:block;font-size:14px;margin-bottom:14px}
+.order :is(input,textarea,select){display:block;background:#ffffffb0;border:1px solid #cbcbbf;border-radius:12px;font-size:16px;margin:6px 0 0;padding:10px;width:100%;height:auto}
+.options{display:grid;grid-template-columns:95px 1fr;gap:14px}
+.order fieldset+fieldset{border-top:1px solid #cbcbbf;padding-top:16px}
+.remove{float:right}.remove,.more{color:#894059;padding-bottom:6px}
+.order [aria-disabled=true]{opacity:.55;cursor:default}
+body:has(dialog[open]){overflow:hidden}
+body footer{padding-right:185px}
+@media(max-width:800px){
+.chat span{display:none}.chat{padding:13px;right:12px}
+.product{display:block;padding:20px 6% 110px}
+.product figure{max-width:320px;margin:0 auto 24px}
+.product small{justify-content:start}
+.product p{margin-left:0}
+body footer{padding:26px 12px 86px}
+body dialog{padding:22px}
+}
 body{background:#fffdf7;color:#343e32;font:15px "DM Sans",sans-serif}
 html{scroll-behavior:smooth}
 button,a{cursor:pointer;transition:.25s}

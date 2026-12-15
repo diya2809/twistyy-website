@@ -22,16 +22,7 @@ Edit products and enquiry options in `app/page.tsx`. The labelled canvas
 illustrations in `app/Art.tsx` stand in for product photography. Favourites
 are stored in the visitor's browser. Payments and a database are outside the current scope.
 
-Optional settings in an untracked `.env.local` file enable the contact links.
-
-| Variable | Public value |
-| --- | --- |
-| `NEXT_PUBLIC_INSTAGRAM_URL` | Full Instagram profile URL |
-| `NEXT_PUBLIC_WHATSAPP_NUMBER` | Business number with country code, digits only |
-
-Restart the development server after changes. Without these values, Instagram
-shows a placeholder and visitors can copy enquiry drafts. Both settings are
-visible in the browser. Never put secrets in public variables or commit credentials.
+The public WhatsApp Business destination and link builder live in `app/shop.ts`. Review the prefilled chat before sending. Prices are estimates and bouquets require a quote. Set `NEXT_PUBLIC_INSTAGRAM_URL` in an untracked `.env.local` for Instagram. Never put secrets in public settings.
 
 ## Production deployment on Vercel
 
@@ -42,8 +33,7 @@ the verified local build. The storefront builds without contact settings.
 
 Before a release, run `npm ci`, `npm run build` and `npm start`. Check the
 production page at 320, 390, 768, 1024 and 1440 CSS pixels. Confirm that
-the page fits the viewport, open Shop, filter by Keychains, then open and
-close the Daisy Charm enquiry. Repeat on the Vercel preview before launch.
+the page fits the viewport, open Shop, filter by Keychains, then inspect the Daisy Charm checkout link without sending an order. Repeat on the Vercel preview before launch.
 
 The catalogue still uses placeholder illustrations. Confirm product details
 and test the public contact links before announcing the store.
